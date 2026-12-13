@@ -1,0 +1,18 @@
+{
+  "course": "Software Engineering Practices for AI Systems",
+  "organization": "SDAIA Academy",
+  "author": "Abdullrhman Aldajani",
+  "model_version": "synthetic-lr-v1",
+  "threshold": 0.5,
+  "features": [
+    "hours_open",
+    "followups",
+    "service_interrupted"
+  ],
+  "intercept": -5.8566,
+  "weights": {
+    "hours_open": 0.18,
+    "followups": 0.45,
+    "service_interrupted": 2.6
+  }
+}
