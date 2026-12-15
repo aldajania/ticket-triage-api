@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: Compile Python source
-        working-directory: build
+       working-directory: 
         run: python -m compileall -q app
 
       - name: Install and test
