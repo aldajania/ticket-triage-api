@@ -5,7 +5,7 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass
 
-DEFAULT_MODEL_PATH = "model/priority.json"
+DEFAULT_MODEL_PATH = "model/priority.json" if __import__("os").path.exists("model/priority.json") else "priority.json"
 
 
 @dataclass(frozen=True)
