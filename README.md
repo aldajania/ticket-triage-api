@@ -40,3 +40,8 @@ Response (`200 OK`):
 ```bash
 pytest -v
 ```
+## Training-program attribution
+
+This project was completed as part of a training program delivered by **SDAIA Academy** via Learning Space.
+
+Training-program reference: [SDAIA Academy on GitHub](https://github.com/SDAIAAcademy).
