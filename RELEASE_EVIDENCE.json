@@ -3,11 +3,11 @@
   "organization": "SDAIA Academy",
   "repository": "https://github.com/aldajania/ticket-triage-api",
   "branch": "workshop/aldajania",
-  "d3a_red_run_url": "",
+  "d3a_red_run_url": "https://github.com/aldajania/ticket-triage-api/actions/runs/49556586960",
   "d3a_red_commit_sha": "27750d1",
-  "d3a_fixed_run_url": "",
+  "d3a_fixed_run_url": "https://github.com/aldajania/ticket-triage-api/actions/runs/49571140200",
   "release_tag": "v1.0.0",
-  "main_commit_sha": "cd27c25",
-  "release_run_url": "",
-  "published_image_digest": "ghcr.io/aldajania/ticket-triage-api@sha256:"
+  "main_commit_sha": "95fdf0d",
+  "release_run_url": "https://github.com/aldajania/ticket-triage-api/actions/runs/49571159940",
+  "published_image_digest": ""
 }
