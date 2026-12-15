@@ -7,7 +7,7 @@
   "d3a_red_commit_sha": "",
   "d3a_fixed_run_url": "",
   "release_tag": "v1.0.0",
-  "main_commit_sha": "",
+  "main_commit_sha": "cd27c25",
   "release_run_url": "",
   "published_image_digest": "ghcr.io/aldajania/ticket-triage-api@sha256:"
 }
