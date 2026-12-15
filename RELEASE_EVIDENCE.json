@@ -1,0 +1,13 @@
+{
+  "author": "Abdullrhman Aldajani",
+  "organization": "SDAIA Academy",
+  "repository": "https://github.com/aldajania/ticket-triage-api",
+  "branch": "workshop/aldajania",
+  "d3a_red_run_url": "",
+  "d3a_red_commit_sha": "",
+  "d3a_fixed_run_url": "",
+  "release_tag": "v1.0.0",
+  "main_commit_sha": "",
+  "release_run_url": "",
+  "published_image_digest": "ghcr.io/aldajania/ticket-triage-api@sha256:"
+}
