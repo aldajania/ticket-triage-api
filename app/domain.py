@@ -1,4 +1,4 @@
-﻿"""Domain logic - Software Engineering Practices for AI Systems (SDAIA Academy) | Abdullrhman Aldajani."""
+"""Domain logic - Software Engineering Practices for AI Systems (SDAIA Academy) | Abdullrhman Aldajani."""
 
 from __future__ import annotations
 
@@ -41,7 +41,9 @@ class ScoreProvider(Protocol):
         """Compute priority score."""
 
 
-def predict_ticket_priority(ticket: TicketInput, scorer: ScoreProvider) -> PriorityDecision:
+def predict_ticket_priority(
+    ticket: TicketInput, scorer: ScoreProvider
+) -> PriorityDecision:
     """Evaluate priority label from model score and threshold."""
     raw_score = scorer.score(
         hours_open=ticket.hours_open,
@@ -50,7 +52,7 @@ def predict_ticket_priority(ticket: TicketInput, scorer: ScoreProvider) -> Prior
     )
     bounded_score = max(0.0, min(1.0, float(raw_score)))
     priority: Literal["normal", "high"] = (
-        "high" if bounded_score > PRIORITY_THRESHOLD else "normal"
+        "high" if bounded_score >= PRIORITY_THRESHOLD else "normal"
     )
     return PriorityDecision(
         priority=priority,
