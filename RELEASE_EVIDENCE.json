@@ -9,5 +9,6 @@
   "release_tag": "v1.0.0",
   "main_commit_sha": "95fdf0d",
   "release_run_url": "https://github.com/aldajania/ticket-triage-api/actions/runs/49571159940",
-  "published_image_digest": ""
+  "published_image_digest": "",
+  "email": "ABALDAJANI1@GMAIL.COM"
 }
