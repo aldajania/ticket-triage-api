@@ -47,7 +47,7 @@ class JsonLinearModelAdapter:
         self._w_interrupted: float = float(weights["service_interrupted"])
 
     @classmethod
-    def from_path(cls, model_path: str | Path) -> "JsonLinearModelAdapter":
+    def from_path(cls, model_path: str | Path) -> JsonLinearModelAdapter:
         path = Path(model_path)
         try:
             raw = path.read_text(encoding="utf-8")

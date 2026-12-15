@@ -5,12 +5,12 @@ from __future__ import annotations
 from contextlib import asynccontextmanager
 from typing import Literal
 
+from app.model_adapter import JsonLinearModelAdapter, ModelUnavailableError
+from app.settings import Settings, get_settings
 from fastapi import FastAPI, HTTPException, Request
 from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictFloat, StrictInt
 
 from app.domain import TicketInput, predict_ticket_priority
-from app.model_adapter import JsonLinearModelAdapter, ModelUnavailableError
-from app.settings import Settings, get_settings
 
 
 class TicketRequest(BaseModel):
